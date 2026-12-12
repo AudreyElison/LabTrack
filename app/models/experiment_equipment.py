@@ -8,4 +8,4 @@ class ExperimentEquipment(db.Model):
 
     experiment = db.relationship("Experiment", back_populates="equipment_links")
 
-    equipment = db.relationship("Equipment", back_populates="experiments_links")
+    equipment = db.relationship("Equipment", back_populates="experiment_links")
