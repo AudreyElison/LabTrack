@@ -16,4 +16,7 @@ def create_app(test_config=None):
 
     db.init_app(app)
 
+    from app.routes.supply_routes import supply_bp
+    app.register_blueprint(supply_bp)
+
     return app
